@@ -1,0 +1,26 @@
+{
+  "name": "chaparro-de-la-vega-backend",
+  "version": "1.0.0",
+  "description": "Backend para la mini app de Telegram del Chaparro de la Vega",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "bot": "node src/bot.js",
+    "seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "cors": "^2.8.5",
+    "node-telegram-bot-api": "^0.66.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
